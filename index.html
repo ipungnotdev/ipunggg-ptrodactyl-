@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IPUNGG SHOP</title>
+
+<style>
+body{
+  margin:0;
+  font-family:Arial;
+  background:#f5f7fb;
+  overflow-x:hidden;
+}
+
+/* MENU HAMBURGER */
+#menuBtn{
+  position: fixed;
+  top: 15px;
+  left: 15px;
+  width: 25px;
+  height: 20px;
+  z-index: 1001;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  cursor: pointer;
+}
+
+#menuBtn span{
+  height: 3px;
+  width: 100%;
+  background: #000; /* default hitam */
+  border-radius: 2px;
+  transition: background 0.3s, transform 0.3s;
+}
+
+#menuBtn.open span{
+  background: #00c6ff; /* biru telor asin */
+}
+
+#menuBtn:hover span{
+  transform: scaleX(1.2);
+}
+
+/* OVERLAY */
+#overlay{
+  position:fixed;
+  top:0;
+  left:0;
+  width:100%;
+  height:100%;
+  background:#f5f7fb;
+  opacity:0.9;
+  display:none;
+  z-index:1000;
+}
+
+/* SIDEBAR */
+#sidebar{
+  position:fixed;
+  top:0;
+  left:0;
+  width:260px;
+  height:100%;
+  background:#111;
+  color:#fff;
+  padding:20px;
+  transform:translateX(-100%);
+  transition:0.3s;
+  z-index:1002;
+}
+
+.menu-item{display:flex;align-items:center;gap:10px;margin:15px 0}
+.menu-item img{width:20px}
+
+/* SLIDER */
+.slider{width:100%;height:180px;position:relative;overflow:hidden}
+.slide{width:100%;height:100%;position:absolute;object-fit:cover;transition:1s}
+
+/* CONTENT */
+.container{padding:15px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:15px}
+
+/* CARD */
+.card{
+  background:#fff;
+  border-radius:18px;
+  padding:15px;
+  text-align:center;
+  box-shadow:0 4px 10px rgba(0,0,0,.1)
+}
+
+.logo{width:70px}
+
+.badge{
+  background:linear-gradient(45deg,#4facfe,#00c6ff);
+  color:#fff;
+  font-size:10px;
+  padding:4px 8px;
+  border-radius:10px;
+  display:inline-block;
+  margin:5px 0
+}
+
+.title{font-size:14px}
+.price{color:#2d7cff;font-weight:bold;margin:8px 0}
+
+.btn{
+  display:block;
+  background:linear-gradient(45deg,#4facfe,#00c6ff);
+  color:#fff;
+  padding:10px;
+  border-radius:10px;
+  text-decoration:none
+}
+
+.box{
+  background:#fff;
+  border-radius:15px;
+  padding:15px;
+  box-shadow:0 4px 10px rgba(0,0,0,0.08);
+  font-size:14px;
+  line-height:1.6
+}
+</style>
+</head>
+
+<body>
+
+<!-- MENU HAMBURGER -->
+<div id="menuBtn" onclick="toggleMenu()">
+  <span></span>
+  <span></span>
+  <span></span>
+</div>
+
+<!-- OVERLAY -->
+<div id="overlay"></div>
+
+<!-- SIDEBAR -->
+<div id="sidebar">
+  <img src="https://cdn-icons-png.flaticon.com/512/1828/1828778.png"
+  onclick="toggleMenu()"
+  style="width:28px;margin-bottom:20px;background:white;padding:5px;border-radius:8px;cursor:pointer;">
+
+  <div class="menu-item">
+    <img src="https://cdn-icons-png.flaticon.com/512/2111/2111646.png">
+    <a href="https://t.me/ipungg26" style="color:white;text-decoration:none;">Telegram</a>
+  </div>
+
+  <div class="menu-item">
+    <img src="https://cdn-icons-png.flaticon.com/512/733/733585.png">
+    <a href="https://whatsapp.com/channel/0029VbC9AsB3wtazd1Pz2k1u" style="color:white;text-decoration:none;">Saluran WA</a>
+  </div>
+
+  <div class="menu-item">
+    <img src="https://cdn-icons-png.flaticon.com/512/847/847969.png">
+    <a href="https://chat.whatsapp.com/FFywa3JxadbH4glaofXBAq?mode=gi_t" style="color:white;text-decoration:none;">Komunitas</a>
+  </div>
+</div>
+
+<!-- BANNER -->
+<div class="slider">
+  <img src="https://img2.pixhost.to/images/6714/708198694_alip-1774527013524.jpg" class="slide" id="s1">
+  <img src="https://img2.pixhost.to/images/6714/708198694_alip-1774527013524.jpg" class="slide" id="s2" style="opacity:0;">
+</div>
+
+<div class="container">
+
+<h3>Panel Pterodactyl</h3>
+
+<div class="grid">
+
+<!-- Panel Ram 2GB -->
+<div class="card">
+  <img src="https://risrfgvolfxuavpsmfjn.supabase.co/storage/v1/object/public/uploads/1773748160406-i19ur35y.jpg" class="logo">
+  <div class="badge">PANEL PTERODACTYL</div>
+  <div class="title">Panel Ram 2GB</div>
+  <div class="price">Rp 3.000</div>
+  <a href="https://wa.me/17422770604?text=Halo%20admin,%20saya%20ingin%20membeli%20Panel%20Ram%202GB%20minta%20QRIS%20nya%20min" class="btn" target="_blank">Order</a>
+</div>
+
+<!-- Panel Ram 3GB -->
+<div class="card">
+  <img src="https://risrfgvolfxuavpsmfjn.supabase.co/storage/v1/object/public/uploads/1773748160406-i19ur35y.jpg" class="logo">
+  <div class="badge">PANEL PTERODACTYL</div>
+  <div class="title">Panel Ram 3GB</div>
+  <div class="price">Rp 5.000</div>
+  <a href="https://wa.me/17422770604?text=Halo%20admin,%20saya%20ingin%20membeli%20Panel%20Ram%203GB%20minta%20QRIS%20nya%20min" class="btn" target="_blank">Order</a>
+</div>
+
+<!-- Panel Ram 5GB -->
+<div class="card">
+  <img src="https://risrfgvolfxuavpsmfjn.supabase.co/storage/v1/object/public/uploads/1773748160406-i19ur35y.jpg" class="logo">
+  <div class="badge">PANEL PTERODACTYL</div>
+  <div class="title">Panel Ram 5GB</div>
+  <div class="price">Rp 7.000</div>
+  <a href="https://wa.me/17422770604?text=Halo%20admin,%20saya%20ingin%20membeli%20Panel%20Ram%205GB%20minta%20QRIS%20nya%20min" class="btn" target="_blank">Order</a>
+</div>
+
+<!-- Panel Ram 6GB -->
+<div class="card">
+  <img src="https://risrfgvolfxuavpsmfjn.supabase.co/storage/v1/object/public/uploads/1773748160406-i19ur35y.jpg" class="logo">
+  <div class="badge">PANEL PTERODACTYL</div>
+  <div class="title">Panel Ram 6GB</div>
+  <div class="price">Rp 9.000</div>
+  <a href="https://wa.me/17422770604?text=Halo%20admin,%20saya%20ingin%20membeli%20Panel%20Ram%206GB%20minta%20QRIS%20nya%20min" class="btn" target="_blank">Order</a>
+</div>
+
+<!-- Panel Ram 7GB -->
+<div class="card">
+  <img src="https://risrfgvolfxuavpsmfjn.supabase.co/storage/v1/object/public/uploads/1773748160406-i19ur35y.jpg" class="logo">
+  <div class="badge">PANEL PTERODACTYL</div>
+  <div class="title">Panel Ram 7GB</div>
+  <div class="price">Rp 12.000</div>
+  <a href="https://wa.me/17422770604?text=Halo%20admin,%20saya%20ingin%20membeli%20Panel%20Ram%207GB%20minta%20QRIS%20nya%20min" class="btn" target="_blank">Order</a>
+</div>
+
+<!-- Panel Ram Unlimited -->
+<div class="card">
+  <img src="https://risrfgvolfxuavpsmfjn.supabase.co/storage/v1/object/public/uploads/1773748160406-i19ur35y.jpg" class="logo">
+  <div class="badge">PANEL PTERODACTYL</div>
+  <div class="title">Panel Ram Unlimited</div>
+  <div class="price">Rp 15.000 🔥</div>
+  <a href="https://wa.me/17422770604?text=Halo%20admin,%20saya%20ingin%20membeli%20Panel%20Ram%20Unlimited%20minta%20QRIS%20nya%20min" class="btn" target="_blank">Order</a>
+</div>
+
+<!-- Reseller Panel -->
+<div class="card">
+  <img src="https://risrfgvolfxuavpsmfjn.supabase.co/storage/v1/object/public/uploads/1773748160406-i19ur35y.jpg" class="logo">
+  <div class="badge">PANEL PTERODACTYL</div>
+  <div class="title">Reseller Panel</div>
+  <div class="price">Rp 20.000</div>
+  <a href="https://wa.me/17422770604?text=Halo%20admin,%20saya%20ingin%20membeli%20Reseller%20Panel%20minta%20QRIS%20nya%20min" class="btn" target="_blank">Order</a>
+</div>
+
+<!-- Owner Reseller -->
+<div class="card">
+  <img src="https://risrfgvolfxuavpsmfjn.supabase.co/storage/v1/object/public/uploads/1773748160406-i19ur35y.jpg" class="logo">
+  <div class="badge">PANEL PTERODACTYL</div>
+  <div class="title">Owner Reseller</div>
+  <div class="price">Rp 25.000</div>
+  <a href="https://wa.me/17422770604?text=Halo%20admin,%20saya%20ingin%20membeli%20Owner%20Reseller%20minta%20QRIS%20nya%20min" class="btn" target="_blank">Order</a>
+</div>
+
+</div>
+
+<h3>Kelebihan Layanan</h3>
+<div class="box">
+<div>✅ Server stabil 24/7</div>
+<div>🧠 Anti mokad</div>
+<div>🛡️ Anti DDoS</div>
+<div>📄 VPS legal</div>
+<div>🔄 Auto restart</div>
+<div>🛠️ Garansi 30 hari</div>
+<div>♻️ Upgrade kapan saja</div>
+</div>
+
+</div>
+
+<!-- AUDIO AUTOPLAY LOOP -->
+<audio autoplay loop>
+  <source src="https://raw.githubusercontent.com/RahmadPasker/dat4/main/uploads/alip-clutch-1774539305276.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+const menuBtn = document.getElementById("menuBtn");
+const sidebar = document.getElementById("sidebar");
+const overlay = document.getElementById("overlay");
+
+// Toggle menu
+function toggleMenu() {
+  if(sidebar.style.transform === "translateX(0px)" || sidebar.style.transform === "translateX(0)") {
+    sidebar.style.transform = "translateX(-100%)";
+    overlay.style.display = "none";
+    menuBtn.classList.remove("open");
+  } else {
+    sidebar.style.transform = "translateX(0)";
+    overlay.style.display = "block";
+    menuBtn.classList.add("open");
+  }
+}
+
+// Klik overlay menutup menu
+overlay.onclick = () => {
+  sidebar.style.transform = "translateX(-100%)";
+  overlay.style.display = "none";
+  menuBtn.classList.remove("open");
+};
+
+// Slider banner
+let a=document.getElementById("s1");
+let b=document.getElementById("s2");
+let x=true;
+
+setInterval(()=>{
+  if(x){a.style.opacity=0;b.style.opacity=1;}
+  else{a.style.opacity=1;b.style.opacity=0;}
+  x=!x;
+},1500);
+</script>
+
+</body>
+  </html>
